@@ -260,7 +260,7 @@ footer{position:absolute;inset:auto 0 18px;text-align:center;font-size:14px;colo
 /* section titles: white, with one cursive word in the gradient, like the hero */
 .pg .sec-head h2{color:var(--ink)}.pg .sec-head em.gr{display:inline-block;margin:0 -.07em}
 /* inner pages: the dust melts away slowly instead of stopping at an edge */
-body[data-v]:not([data-v=home]) canvas#gl{-webkit-mask-image:linear-gradient(#000 83%,#000c 88%,#0007 92%,#0003 96%,#0000);mask-image:linear-gradient(#000 83%,#000c 88%,#0007 92%,#0003 96%,#0000)}
+body[data-v]:not([data-v=home]) #gl{-webkit-mask-image:linear-gradient(#000 83%,#000c 88%,#0007 92%,#0003 96%,#0000);mask-image:linear-gradient(#000 83%,#000c 88%,#0007 92%,#0003 96%,#0000)}
 .pg .plist h3{color:var(--ink)}
 /* logo folio: one tile, one logo, its name below. Pointing shows the second version; a click opens the logo full screen with its colours */
 .lgrid{position:relative;z-index:2;list-style:none;margin:14px 0 clamp(50px,8vh,84px);padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(30px,4vw,48px) clamp(18px,2.2vw,30px)}.lgrid>li{margin:0;min-width:0}
@@ -351,7 +351,7 @@ dialog.brand{overscroll-behavior:contain}
 .ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-5px;border:0;border-radius:0;background:#FBF8F3}.ctl input::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:0;background:#FBF8F3}.ctl input:focus-visible{outline:2px solid #FFBFE0;outline-offset:-8px}
 @media(max-width:600px){.ctl{flex-wrap:wrap;gap:0}.ctl input{order:-1;flex:1 0 calc(100% - 28px);height:40px;margin:0 14px}.ctl button{width:50px;height:50px;border-top:1px solid var(--hl)}.ctl .tm{flex:1;height:50px;display:grid;place-items:center end;border-top:1px solid var(--hl);padding:0 14px}}
 /* the About page ends with the very same contact section as the home page */
-body[data-v=about][data-end] canvas#gl{-webkit-mask-image:none;mask-image:none}body[data-v=about] #page{padding-bottom:0}body[data-v=about] #contact{margin-top:clamp(40px,8vh,90px)}
+body[data-v=about][data-end] #gl{-webkit-mask-image:none;mask-image:none}body[data-v=about] #page{padding-bottom:0}body[data-v=about] #contact{margin-top:clamp(40px,8vh,90px)}
 /* the contact words differ: one version on the home page, another at the end of About */
 body[data-v=about] .on-h,body:not([data-v=about]) .on-a{display:none!important}
 /* the mark sits in a thin line box, like everything else on the page */
@@ -368,9 +368,13 @@ body[data-v=about] .on-h,body:not([data-v=about]) .on-a{display:none!important}
 #work.w{border-bottom:1px solid var(--hl)}#process.w{border-inline:0;margin-top:clamp(64px,11vh,120px)}#process>.hd{padding-inline:0;padding-bottom:40px}#process ol{border:1px solid var(--hl)}
 /* the planets of the companies are layers of the page, so they glide without the ring being drawn again */
 #cl img.pb{zoom:1!important;opacity:1;position:absolute;left:-50px;top:-50px;width:100px!important;height:100px!important;max-width:none!important;max-height:none!important;filter:none;will-change:transform;z-index:0}#cl li,#cl h2{z-index:1}.flat #cl img.pb{display:none}
-/* a still picture of the ring, there from the first moment, until the moving one takes over */
-#pic{position:absolute;left:0;right:0;top:-20vh;height:140vh;z-index:0;pointer-events:none;background:url(i/ring-wide.webp) 50% 50%/auto 100% no-repeat;-webkit-mask-image:linear-gradient(#0000 14.5%,#000 30%);mask-image:linear-gradient(#0000 14.5%,#000 30%)}@media(max-aspect-ratio:1/1){#pic{background-image:url(i/ring-tall.webp)}}body{overflow-x:clip}
-.flat #pic{-webkit-mask-image:linear-gradient(#0000 14.5%,#000 30%,#000 66%,#0000 82%);mask-image:linear-gradient(#0000 14.5%,#000 30%,#000 66%,#0000 82%)}
+/* the space behind the site: finished pictures of the ring, soft light and stars */
+#gl{opacity:1;overflow:hidden;pointer-events:none}#gl>*{position:absolute;will-change:transform,opacity}
+#pic{left:calc(50% - max(140vh,50vw));width:max(280vh,100vw);top:-20vh;height:140vh;transform-origin:50% 62%;background:url(i/ring-wide.webp) 50% 50%/auto 100% no-repeat;-webkit-mask-image:linear-gradient(#0000 14.5%,#000 30%);mask-image:linear-gradient(#0000 14.5%,#000 30%)}@media(max-aspect-ratio:1/1){#pic{left:calc(50% - 35.6vh);width:71.2vh;background-image:url(i/ring-tall.webp)}}
+#co,#wk{left:0;top:0;opacity:0;visibility:hidden}#co{width:1900px;height:1180px}#wk{width:1440px;height:1700px;-webkit-mask-image:linear-gradient(90deg,#0001 26%,#000 47%);mask-image:linear-gradient(90deg,#0001 26%,#000 47%)}#co[data-on]{background:url(i/co-wide.webp) 0 0/100% 100% no-repeat}#wk[data-on]{background:url(i/work.webp) 0 0/100% 100% no-repeat}
+@media(max-aspect-ratio:1/1){#co{width:600px;height:600px}#co[data-on]{background-image:url(i/co-tall.webp)}#wk{-webkit-mask-image:linear-gradient(90deg,#0005,#000 45%);mask-image:linear-gradient(90deg,#0005,#000 45%)}}
+#sky{inset:0}#sky::before{content:"";position:absolute;inset:0;background:url(i/haze.webp) 50% 50%/100% 100% no-repeat;opacity:.18}@media(max-aspect-ratio:1/1){#sky::before{background-size:cover}}#sky::after{content:"";position:absolute;inset:0;background:url(i/stars.webp) 50% 50%/cover no-repeat;-webkit-mask-image:radial-gradient(60% 46% at 50% 38%,#0003 55%,#000);mask-image:radial-gradient(60% 46% at 50% 38%,#0003 55%,#000)}
+body{overflow-x:clip}
 /* the first screen: the picture is there at once, and the words come up quickly, one after another */
 #hin h1 .wd>span{animation-duration:.75s!important}#hin h1 em .wd>span{animation-duration:.75s,9s!important}#hin h1 .wd>span{will-change:transform}#hin .who,#hin .in{animation:up .4s cubic-bezier(.2,.7,.2,1) both!important}#hin .who{animation-delay:.08s!important}#hin .in{animation-delay:.45s!important}#hin .bt{animation:up .4s cubic-bezier(.2,.7,.2,1) .55s both}@keyframes up{from{opacity:0;transform:translateY(14px)}}#hin .pl.rv:not(.o){animation:drift 9s steps(72) infinite alternate!important}#hin .pl.o.rv{animation:none!important}
 @media(prefers-reduced-motion:reduce){#hin h1 .wd>span,#hin .who,#hin .in,#hin .bt{animation:none!important}}
