@@ -376,10 +376,14 @@ body[data-v=about] .on-h,body:not([data-v=about]) .on-a{display:none!important}
 @media(max-aspect-ratio:1/1){#pic{left:calc(50% - 35.6vh);width:71.2vh}#co{width:600px;height:600px}#sky .hz{left:calc(50% - 90vh);width:180vh}}
 body{overflow-x:clip}
 /* the first screen: the picture is there at once, and the words come up quickly, one after another */
-#hin h1 .wd>span{animation-duration:.75s!important}#hin h1 em .wd>span{animation-duration:.75s,9s!important}#hin h1 .wd>span{will-change:transform}#hin .who,#hin .in{animation:up .4s cubic-bezier(.2,.7,.2,1) both!important}#hin .who{animation-delay:.08s!important}#hin .in{animation-delay:.45s!important}#hin .bt{animation:up .4s cubic-bezier(.2,.7,.2,1) .55s both}@keyframes up{from{opacity:0;transform:translateY(14px)}}#hin .pl.rv:not(.o){animation:drift 9s steps(72) infinite alternate!important}#hin .pl.o.rv{animation:none!important}
+#hin h1 .wd>span{animation-duration:.55s!important}#hin h1 em .wd>span{animation-duration:.55s,9s!important}#hin h1 .wd>span{will-change:transform}#hin .who,#hin .in{animation:up .4s cubic-bezier(.2,.7,.2,1) both!important}#hin .who{animation-delay:0s!important}#hin .in{animation-delay:.22s!important}#hin .bt{animation:up .4s cubic-bezier(.2,.7,.2,1) .3s both}@keyframes up{from{opacity:0;transform:translateY(14px)}}#hin .pl.rv:not(.o){animation:drift 9s steps(72) infinite alternate!important}#hin .pl.o.rv{animation:none!important}
 @media(prefers-reduced-motion:reduce){#hin h1 .wd>span,#hin .who,#hin .in,#hin .bt{animation:none!important}}
 #pls .pt,.or{will-change:transform}#pls img{transition:scale .25s}#pls .hot img{scale:1.14}
 .hold #hin,.hold #hin *{animation-play-state:paused!important}
 /* what travels round the ring is moved by the graphics chip alone */
 #cl li{will-change:transform;transform-origin:0 0}#cl li>span{transform:translate(-50%,-50%)}#cl h2 em{animation:none!important}
 .fly #pic,.fly #co,.fly #wk,.fly #sky,.fly #cl{visibility:visible!important}.fly #hin,.fly #work{will-change:transform}
+/* while a move plays, only the part of the list that can be seen travels; its first rows are simply there */
+.fly #work.w{height:210vh;overflow:hidden;overflow:clip}#list li:nth-child(-n+3){opacity:1;transition:none}
+/* the box stays round the mark when you point at it or press it */
+#bar .lg:hover,#bar .lg:focus-visible,#bar .lg:active{width:40px;height:40px;border:1px solid #FFBFE0;background:#0B0B0C}@media(max-width:600px){#bar .lg:hover,#bar .lg:focus-visible,#bar .lg:active{width:38px;height:38px}}
