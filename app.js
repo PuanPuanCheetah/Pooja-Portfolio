@@ -25,10 +25,11 @@ let gl=0,rest=0,ty=null,tx=0;const W=()=>$('work').offsetTop,next=d=>{if(site.vi
  // the last step: from the end of "How I work" to the contact, and back
  if(d>0&&y>=q-3&&y<K-3)return K;if(d<0&&y>Q+3&&y<=K+3)return Q;
  const s=[0,$('clients').offsetTop,W()];if(d>0)return y<W()-3?s.find(v=>v>y+3):-1;return y>3&&y<=W()+3?s.filter(v=>v<y-3).pop():-1};
-const glide=y1=>{const y0=scrollY,L=Math.abs(y1-y0),T=Math.max(500,Math.min(2600,L/innerHeight*(y1==$('contact').offsetTop?1150:1250))),id=++gl;let t0;const f=n=>{if(id!=gl)return;t0??=n;const p=Math.min(1,(n-t0)/T),e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;scrollTo(0,y0+(y1-y0)*e);if(p<1)requestAnimationFrame(f);else{site.g=0;rest=performance.now()}};site.g=1;requestAnimationFrame(f)};
-if(!still)document.documentElement.classList.add('stops');let lastW=0,lastD=0;addEventListener('wheel',e=>{if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;const n=performance.now(),gap=n-lastW,d=Math.abs(e.deltaY),push=d>lastD*1.6&&d>12;lastW=n;lastD=d;if(site.g){e.preventDefault();return}
- // let the tail of a trackpad swipe run out, so it does not carry on into the list
- if(rest&&n-rest<450&&gap<120&&!push){e.preventDefault();return}rest=0;const y=next(e.deltaY);if(y>=0){e.preventDefault();if(d>2)glide(y)}},{passive:false});
+const glide=y1=>{const y0=scrollY,L=Math.abs(y1-y0),T=Math.max(450,Math.min(2200,L/innerHeight*950)),id=++gl;let t0;const f=n=>{if(id!=gl)return;t0??=n;const p=Math.min(1,(n-t0)/T),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;scrollTo(0,y0+(y1-y0)*e);if(p<1)requestAnimationFrame(f);else{site.g=0;rest=performance.now()}};site.g=1;requestAnimationFrame(f)};
+if(!still)document.documentElement.classList.add('stops');let lastW=0,pace=0,hot=0,shut=0,notch=0;addEventListener('wheel',e=>{if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;// the time of the swipe itself, so a busy moment on the page cannot be mistaken for a new one
+ const n=e.timeStamp,gap=n-lastW,d=Math.abs(e.deltaY),v=d/Math.max(8,Math.min(400,gap)),up=v>pace*2.2&&d>10;lastW=n;hot=up?hot+1:0;const fresh=gap>700;pace=fresh?v:up?pace:pace+(v-pace)*.35;if(site.g){shut=1;e.preventDefault();return}
+ // one swipe is one stop: what is left of it is swallowed until it runs out, or until a clearly stronger, new swipe begins
+ if(shut){const wh=d>=90&&Math.abs(e.wheelDeltaY||0)%120==0;notch=wh?notch+1:0;const since=performance.now()-rest;if(since<350||!fresh&&hot<3&&!(notch>1&&since>500)){e.preventDefault();return}shut=0;hot=0;pace=v}rest=0;const y=next(e.deltaY);if(y>=0){e.preventDefault();if(d>2)glide(y)}},{passive:false});
 {const k=document.querySelector('#work .stick'),f=()=>k.classList.toggle('on',scrollY>W()+2);addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()}
 $('more').onclick=()=>{if(!site.g)still?scrollTo(0,W()):glide(W())};
 // however you got there (scroll bar, resize, a swipe that ran out), the page never rests between two stops
@@ -66,7 +67,7 @@ document.addEventListener('animationend',e=>{const b=e.target;if(e.animationName
 {const S='#process li,.pg .jump a',run=new WeakMap(),of=e=>e.target.closest&&e.target.closest(S),go=(el,out)=>{const pe=el.matches('li')?'::before':'::after',old=run.get(el),now=old?getComputedStyle(el,pe).clipPath:'inset(0 0 0 0)',ms=el.matches('li')?600:380;if(old)old.cancel();
   const a=el.animate({clipPath:out?[now=='none'?'inset(0 0 0 0)':now,'inset(0 0 0 100%)']:['inset(0 100% 0 0)','inset(0 0 0 0)']},{duration:ms,easing:'cubic-bezier(.3,.6,.2,1)',pseudoElement:pe});run.set(el,a);a.onfinish=()=>run.delete(el)};
  if(!still)for(const t of['pointerover','pointerout'])document.addEventListener(t,e=>{const el=of(e);if(el&&e.pointerType=='mouse'&&!el.contains(e.relatedTarget))go(el,t=='pointerout')})}
-history.scrollRestoration='manual';if(!still){const h=$('hin').querySelector('h1');words(h,.25,.08)}
+history.scrollRestoration='manual';
 route(true);
 $('cp').onclick=async()=>{const b=$('cp');try{await navigator.clipboard.writeText('pooja.joshi011@gmail.com');b.textContent='Copied'}catch(e){getSelection().selectAllChildren($('em'));b.textContent='Selected'}setTimeout(()=>b.textContent='Copy email',2200)};
 // the resume: a normal download on the website; inside the Claude preview the file is saved through Claude
