@@ -67,7 +67,7 @@ document.addEventListener('animationend',e=>{const b=e.target;if(e.animationName
 {const S='#process li,.pg .jump a',run=new WeakMap(),of=e=>e.target.closest&&e.target.closest(S),go=(el,out)=>{const pe=el.matches('li')?'::before':'::after',old=run.get(el),now=old?getComputedStyle(el,pe).clipPath:'inset(0 0 0 0)',ms=el.matches('li')?600:380;if(old)old.cancel();
   const a=el.animate({clipPath:out?[now=='none'?'inset(0 0 0 0)':now,'inset(0 0 0 100%)']:['inset(0 100% 0 0)','inset(0 0 0 0)']},{duration:ms,easing:'cubic-bezier(.3,.6,.2,1)',pseudoElement:pe});run.set(el,a);a.onfinish=()=>run.delete(el)};
  if(!still)for(const t of['pointerover','pointerout'])document.addEventListener(t,e=>{const el=of(e);if(el&&e.pointerType=='mouse'&&!el.contains(e.relatedTarget))go(el,t=='pointerout')})}
-history.scrollRestoration='manual';if(!still){const h=$('hin').querySelector('h1');words(h,.25,.08)}
+history.scrollRestoration='manual';
 route(true);
 $('cp').onclick=async()=>{const b=$('cp');try{await navigator.clipboard.writeText('pooja.joshi011@gmail.com');b.textContent='Copied'}catch(e){getSelection().selectAllChildren($('em'));b.textContent='Selected'}setTimeout(()=>b.textContent='Copy email',2200)};
 // the resume: a normal download on the website; inside the Claude preview the file is saved through Claude
