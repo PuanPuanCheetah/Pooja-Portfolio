@@ -139,3 +139,6 @@ const draw=()=>{const W=document.documentElement.clientWidth,H=P.offsetHeight;if
  const m=W*TH/1e6;spray(L[1],Math.round(1500*m),.32,.75,.10,.62,1);spray(L[2],Math.round(46*m),.7,1.55,.35,.95,0);move()};
 const move=()=>{if(calm||!sh)return;const y=P.getBoundingClientRect().top;if(y>innerHeight||y<-sh)return;const t=(y-innerHeight*.1)/sh;L[0].style.transform=`translate3d(0,${(-t*.012*sh-sh*.08).toFixed(1)}px,0)`;L[1].style.transform=`translate3d(0,${(t*.035*sh-sh*.08).toFixed(1)}px,0)`;L[2].style.transform=`translate3d(0,${(t*.075*sh-sh*.08).toFixed(1)}px,0)`};
 let tm;new ResizeObserver(()=>{clearTimeout(tm);tm=setTimeout(draw,sw?200:0)}).observe(P);addEventListener('scroll',move,{passive:true})}
+
+// what is out of sight rests
+{const o=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('away',!e.isIntersecting)),{rootMargin:'80px'});for(const i of['hero','process','contact','clients']){const e=document.getElementById(i);e&&o.observe(e)}}
