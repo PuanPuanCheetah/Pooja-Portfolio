@@ -335,7 +335,7 @@ dialog.brand{overscroll-behavior:contain}
 .kd .tw{white-space:nowrap}
 @media(max-width:600px){#list .kd{font-size:clamp(13.5px,4.05vw,16px)}.kd s{margin:0 clamp(5px,1.8vw,8px);width:4px;height:4px}}
 /* the company logos are pure white, near or far */
-#cl li img{filter:brightness(0) invert(1)!important;opacity:1!important}
+#cl li img{filter:none!important;opacity:1!important}
 /* the companies: a plain word and a line of light running down, so it is clear there is more below */
 #more{position:absolute;left:50%;bottom:0;translate:-50% 0;display:grid;justify-items:center;gap:9px;padding:10px 24px 0;border:0;background:none;color:#fff;font:400 16px/1 DM;cursor:pointer;pointer-events:auto}
 #more i{position:relative;width:2px;height:34px;overflow:hidden;background:#ffffff2e}#more i::after{content:"";position:absolute;left:0;top:0;width:100%;height:60%;background:linear-gradient(#8FD2FF00,#C9B8FF 35%,#FFB6D4 65%,#FFEDA6);animation:down 1.7s cubic-bezier(.5,0,.3,1) infinite}@keyframes down{from{transform:translateY(-110%)}to{transform:translateY(190%)}}
@@ -368,15 +368,18 @@ body[data-v=about] .on-h,body:not([data-v=about]) .on-a{display:none!important}
 #work.w{border-bottom:1px solid var(--hl)}#process.w{border-inline:0;margin-top:clamp(64px,11vh,120px)}#process>.hd{padding-inline:0;padding-bottom:40px}#process ol{border:1px solid var(--hl)}
 /* the planets of the companies are layers of the page, so they glide without the ring being drawn again */
 #cl img.pb{zoom:1!important;opacity:1;position:absolute;left:-50px;top:-50px;width:100px!important;height:100px!important;max-width:none!important;max-height:none!important;filter:none;will-change:transform;z-index:0}#cl li,#cl h2{z-index:1}.flat #cl img.pb{display:none}
-/* the space behind the site: finished pictures of the ring, soft light and stars */
-#gl{opacity:1;overflow:hidden;pointer-events:none}#gl>*{position:absolute;will-change:transform,opacity}
-#pic{left:calc(50% - max(140vh,50vw));width:max(280vh,100vw);top:-20vh;height:140vh;transform-origin:50% 62%;background:url(i/ring-wide.webp) 50% 50%/auto 100% no-repeat;-webkit-mask-image:linear-gradient(#0000 14.5%,#000 30%);mask-image:linear-gradient(#0000 14.5%,#000 30%)}@media(max-aspect-ratio:1/1){#pic{left:calc(50% - 35.6vh);width:71.2vh;background-image:url(i/ring-tall.webp)}}
-#co,#wk{left:0;top:0;opacity:0;visibility:hidden}#co{width:1900px;height:1180px}#wk{width:1440px;height:1700px;-webkit-mask-image:linear-gradient(90deg,#0001 26%,#000 47%);mask-image:linear-gradient(90deg,#0001 26%,#000 47%)}#co[data-on]{background:url(i/co-wide.webp) 0 0/100% 100% no-repeat}#wk[data-on]{background:url(i/work.webp) 0 0/100% 100% no-repeat}
-@media(max-aspect-ratio:1/1){#co{width:600px;height:600px}#co[data-on]{background-image:url(i/co-tall.webp)}#wk{-webkit-mask-image:linear-gradient(90deg,#0005,#000 45%);mask-image:linear-gradient(90deg,#0005,#000 45%)}}
-#sky{inset:0}#sky::before{content:"";position:absolute;inset:0;background:url(i/haze.webp) 50% 50%/100% 100% no-repeat;opacity:.18}@media(max-aspect-ratio:1/1){#sky::before{background-size:cover}}#sky::after{content:"";position:absolute;inset:0;background:url(i/stars.webp) 50% 50%/cover no-repeat;-webkit-mask-image:radial-gradient(60% 46% at 50% 38%,#0003 55%,#000);mask-image:radial-gradient(60% 46% at 50% 38%,#0003 55%,#000)}
+/* the space behind the site: finished pictures of the ring, soft light and stars. Plain images on layers of their own, so moving them is free */
+#gl{opacity:1;overflow:hidden;pointer-events:none}#gl picture{display:contents}#gl img{display:block;position:absolute;max-width:none;margin:0}#pic,#co,#wk,#sky{position:absolute;will-change:transform,opacity;backface-visibility:hidden}
+#pic{left:calc(50% - 140vh);width:280vh;height:140vh;top:-20vh;transform-origin:50% 62%}#co,#wk{left:0;top:0;opacity:0}#co{width:1900px;height:1180px}#wk{width:1440px;height:1700px}
+#sky{inset:0}#sky .hz{left:0;top:0;width:100%;height:100%;opacity:.18}#sky .st{left:calc(50% - max(50vw,89.95vh));top:calc(50% - max(27.8vw,50vh));width:max(100vw,179.9vh);height:max(55.6vw,100vh)}
+@media(min-aspect-ratio:28/10){#pic{left:0;width:100vw;object-fit:cover}}
+@media(max-aspect-ratio:1/1){#pic{left:calc(50% - 35.6vh);width:71.2vh}#co{width:600px;height:600px}#sky .hz{left:calc(50% - 90vh);width:180vh}}
 body{overflow-x:clip}
 /* the first screen: the picture is there at once, and the words come up quickly, one after another */
 #hin h1 .wd>span{animation-duration:.75s!important}#hin h1 em .wd>span{animation-duration:.75s,9s!important}#hin h1 .wd>span{will-change:transform}#hin .who,#hin .in{animation:up .4s cubic-bezier(.2,.7,.2,1) both!important}#hin .who{animation-delay:.08s!important}#hin .in{animation-delay:.45s!important}#hin .bt{animation:up .4s cubic-bezier(.2,.7,.2,1) .55s both}@keyframes up{from{opacity:0;transform:translateY(14px)}}#hin .pl.rv:not(.o){animation:drift 9s steps(72) infinite alternate!important}#hin .pl.o.rv{animation:none!important}
 @media(prefers-reduced-motion:reduce){#hin h1 .wd>span,#hin .who,#hin .in,#hin .bt{animation:none!important}}
 #pls .pt,.or{will-change:transform}#pls img{transition:scale .25s}#pls .hot img{scale:1.14}
 .hold #hin,.hold #hin *{animation-play-state:paused!important}
+/* what travels round the ring is moved by the graphics chip alone */
+#cl li{will-change:transform;transform-origin:0 0}#cl li>span{transform:translate(-50%,-50%)}#cl h2 em{animation:none!important}
+.fly #pic,.fly #co,.fly #wk,.fly #sky,.fly #cl{visibility:visible!important}.fly #hin,.fly #work{will-change:transform}
