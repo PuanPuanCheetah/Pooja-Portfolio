@@ -1,0 +1,28 @@
+<header>
+    <a class="back-link" href="#work">← All work</a>
+    <span class="eyebrow">Logo · Branding · Landing page</span>
+    <h1><em class="gr">SMIW</em></h1>
+    <p class="lead">Logo, brand identity and landing page for SMIW (Spoilt Indian Modern Woman), a brand making bags from plant-based leather.</p>
+  </header>
+
+  <div class="slides">
+    <img src="smiw/01.webp" width="1200" height="900" alt="SMIW introduction: plant-based leather bags, with a tan tote.">
+    <img src="smiw/02.gif" width="1000" height="750" alt="SMIW logo animation." loading="lazy">
+    <img src="smiw/03.webp" width="1200" height="900" alt="SMIW logo, Spoilt Indian Modern Woman, over a dark photo." loading="lazy">
+    <img src="smiw/04.webp" width="1200" height="900" alt="Colour palette and Montserrat typography." loading="lazy">
+    <img src="smiw/05.webp" width="1200" height="900" alt="Business cards on concrete." loading="lazy">
+    <img src="smiw/06.webp" width="1200" height="900" alt="SMIW logo on a dark T-shirt." loading="lazy">
+    <img src="smiw/07.webp" width="1200" height="900" alt="Bus-stop poster: Choose cruelty free leather luxury." loading="lazy">
+    <img src="smiw/08.webp" width="1200" height="900" alt="White shopping bag with the SMIW logo." loading="lazy">
+    <img src="smiw/09.webp" width="1200" height="900" alt="Black crossbody bag next to the SMIW logo." loading="lazy">
+    <img src="smiw/10.webp" width="1200" height="900" alt="SMIW logo on a green background." loading="lazy">
+    <img src="smiw/11.gif" width="1080" height="720" alt="Landing page: Sustainable Luxury." loading="lazy">
+    <img src="smiw/12.gif" width="1000" height="750" alt="Landing page on a laptop." loading="lazy">
+    <img src="smiw/13.webp" width="1200" height="900" alt="Thank you for watching." loading="lazy">
+  </div>
+
+  <div class="links">
+    <a class="btn primary" href="#work">← Back to all work</a>
+    <a class="btn" href="https://www.behance.net/gallery/205498803/Logo-Branding-UI-design-(Landing-page)-SMIW" target="_blank" rel="noopener">View on Behance ↗</a>
+  </div>
+<a class="nxt" href="#logo-folio"><small>Next project</small><b>Logo folio</b></a>

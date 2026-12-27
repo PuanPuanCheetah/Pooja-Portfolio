@@ -1,0 +1,32 @@
+<header>
+    <a class="back-link" href="#work">← All work</a>
+    <span class="eyebrow">Wellness · Mobile app · UI/UX &amp; branding</span>
+    <h1><em class="gr">Mido:</em> a calm companion for daily meditation</h1>
+    <p class="lead">Mido is for people who want to meditate but don't know where to start, or keep forgetting. I spoke to six people aged 25 to 40, then designed a dark, low-glare app with gentle reminders, simple onboarding and a short check-in after each session. I also designed the logo, the visual identity and the motion graphics.</p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Product designer</dd></div>
+      <div><dt>Type</dt><dd>App &amp; branding</dd></div>
+      <div><dt>Research</dt><dd>6 interviews</dd></div>
+      <div><dt>Tools</dt><dd>Figma, After Effects</dd></div>
+    </dl>
+  </header>
+
+  <div class="slides">
+    <img src="mido/01.webp" width="1920" height="1080" alt="Mido: A Mindful Companion, UI-UX design cover with two phones showing the app.">
+    <video poster="mido/02-poster.jpg" width="1920" height="1080" autoplay muted loop playsinline preload="metadata" aria-label="Animated intro: a person meditating."><source src="mido/02.mp4" type="video/mp4"></video>
+    <img src="mido/03.webp" width="1920" height="1632" alt="Logo and icon: the Mido wordmark, its colour variants and the app icon on a home screen." loading="lazy">
+    <img src="mido/04.webp" width="1920" height="836" alt="Typography and colour: Gilroy typeface, lilac, aqua, white and near-black, plus a lilac-to-aqua gradient." loading="lazy">
+    <img src="mido/05.webp" width="1920" height="1868" alt="Objectives, user research with 6 people aged 25 to 40, pain points, insights and two personas, Emma and Daniel." loading="lazy">
+    <img src="mido/06.webp" width="1920" height="1703" alt="Wireframe: user flow from splash screen through sign up, reminder setup, dashboard, course pages and session check-in." loading="lazy">
+    <img src="mido/07.webp" width="1920" height="2701" alt="Final screens of the Mido app." loading="lazy">
+    <img src="mido/08.webp" width="1920" height="736" alt="Mido app on a phone over a misty landscape." loading="lazy">
+    <video poster="mido/09-poster.jpg" width="1920" height="1080" autoplay muted loop playsinline preload="metadata" aria-label="Motion graphics: animated mandala and breathing shapes used in the app."><source src="mido/09.mp4" type="video/mp4"></video>
+    <video poster="mido/10-poster.jpg" width="1920" height="1080" autoplay muted loop playsinline preload="metadata" aria-label="Animated background waves."><source src="mido/10.mp4" type="video/mp4"></video>
+    <img src="mido/11.webp" width="1920" height="600" alt="Thank you for watching." loading="lazy">
+  </div>
+
+  <div class="links">
+    <a class="btn primary" href="#work">← Back to all work</a>
+    <a class="btn" href="https://www.behance.net/gallery/228589047/Mido-Meditation-App-UI-UX-Design" target="_blank" rel="noopener">View on Behance ↗</a>
+  </div>
+<a class="nxt" href="#freebird"><small>Next project</small><b>Freebird Nest</b></a>

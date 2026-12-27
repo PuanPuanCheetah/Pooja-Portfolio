@@ -1,0 +1,164 @@
+<header class="hero">
+    <a class="back-link" href="#work">← All work</a>
+    <span class="eyebrow">AI product · Brand identity · Web app</span>
+    <h1><em class="gr">Brandate:</em> AI that turns one sentence into a whole brand</h1>
+    <p class="lead">I designed and built Brandate, an AI tool that turns a one-sentence idea into a brand kit: a colour palette, a font pair, mockups, and a 13-page brand book you can download as a PDF.</p>
+    <dl class="meta"><div><dt>Role</dt><dd>Designer &amp; builder</dd></div><div><dt>Type</dt><dd>AI product</dd></div><div><dt>Tools</dt><dd>Figma, Claude</dd></div></dl>
+    <div class="stats"><div><strong>1</strong><small>Sentence to start</small></div><div><strong>4</strong><small>Steps: palette, fonts, visuals, book</small></div><div><strong>4</strong><small>Product mockups</small></div><div><strong>13</strong><small>Brand book pages</small></div></div>
+    <div class="jump"><a href="#idea">The idea</a><a href="#research">Research</a><a href="#identity">Logo, colour &amp; type</a><a href="#flow">The flow</a><a href="#book">Brand book</a></div>
+    <figure class="hero-shot"><img src="brandate/hero-3.webp" width="1800" height="1110" alt="Brandate home page: Build a brand people remember, with the brand kit cover" data-zoom></figure>
+  </header>
+
+  <section id="idea">
+    <div class="sec-head"><span class="num">01</span><h2>The <em class="gr">idea</em></h2><p>A brand usually takes a designer, a lot of back and forth, and a guidelines document at the end. Brandate gets someone to a first, usable version in minutes, so they can start with something real and refine it.</p></div>
+    <div class="two">
+      <div class="card">
+        <h3>Who it's for</h3>
+        <p>Anyone starting something who needs a brand before they have a designer. The start screen suggests a few ideas to begin from:</p>
+        <div class="chips"><span class="chip">Meditation app</span><span class="chip">Streetwear label</span><span class="chip">Neighborhood bakery</span><span class="chip">AI tool for small business</span></div>
+      </div>
+      <div class="card">
+        <h3>What you get</h3>
+        <p>Colours with names, roles and contrast checks. A heading font and a body font that belong together. Your brand on products like signs, bags and boxes. A 13-page brand book as a PDF or an image.</p>
+      </div>
+    </div>
+    <div class="steps" style="margin-top:28px">
+      <div class="step"><b>01</b><h3>Describe</h3><p>Tell Brandate about your brand in one sentence.</p></div>
+      <div class="step"><b>02</b><h3>Refine</h3><p>Edit the colours, check contrast, and pick fonts.</p></div>
+      <div class="step"><b>03</b><h3>Download</h3><p>Get a full brand book as a PDF or an image.</p></div>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="sec-head"><span class="num">02</span><h2><em class="gr">Research</em></h2><p>I started with public data on how small businesses get their first brand, then talked to owners. Four numbers and one interview shaped the product.</p></div>
+    <div class="facts4">
+      <figure class="fact"><strong>7.3 crore+</strong><figcaption>businesses registered on India's Udyam portal since 2020. Each one needs a name, colours and a logo.</figcaption><a href="https://www.thestatesman.com/business/msme-sector-achieves-key-milestones-in-2025-udyam-registrations-cross-7-3-crore-msme-ministry-1503532923.html" target="_blank" rel="noopener">MSME Ministry, Year-End Review 2025</a></figure>
+      <figure class="fact"><strong>78.6%</strong><figcaption>of small businesses create their logo before they launch, before there's any revenue to spend on design.</figcaption><a href="https://www.prweb.com/releases/how_small_businesses_create_a_logo_a_logaster_study/prweb17906489.htm" target="_blank" rel="noopener">Logaster small business study, 2021</a></figure>
+      <figure class="fact"><strong>74%</strong><figcaption>of small businesses would spend $100 or less on a logo. One in five want it free.</figcaption><a href="https://www.prweb.com/releases/how_small_businesses_create_a_logo_a_logaster_study/prweb17906489.htm" target="_blank" rel="noopener">Logaster small business study, 2021</a></figure>
+      <figure class="fact"><strong>81%</strong><figcaption>of organisations still deal with off-brand content, even though consistent branding is linked to up to 33% more revenue.</figcaption><a href="https://prnewswire.com/news-releases/study-finds-companies-with-consistent-branding-can-see-up-to-33-increase-in-revenue-300967219.html" target="_blank" rel="noopener">Lucidpress, State of Brand Consistency, 2019</a></figure>
+    </div>
+    <h3 style="font-size:1.5rem;margin:48px 0 16px">What that meant for Brandate</h3>
+    <ol class="takeaways">
+      <li><b>It has to work before launch.</b> People need a brand at the very start, so Brandate begins with one sentence about an idea, not an existing logo or website.</li>
+      <li><b>It has to cost little and take minutes.</b> Most owners won't pay a designer, so Brandate builds the whole kit from one sentence, with no design skills needed.</li>
+      <li><b>A logo isn't enough.</b> Brands drift when there are no rules, so every kit ends with a brand book that says how to use the colours, type and logo.</li>
+    </ol>
+    <h3 style="font-size:1.5rem;margin:48px 0 8px">Talking to owners</h3>
+    <p class="note" style="margin:0 0 20px">The data told me what was common. I wanted to hear what it actually feels like, so I started interviewing small business owners and asked them to try Brandate.</p>
+    <div class="interview">
+      <div class="who"><span class="eyebrow">Interview 01</span><b>Café owner, South Goa</b><span>Branded the café with a freelancer, then tried Brandate</span></div>
+      <div class="finds">
+        <figure class="find"><span class="k">Finding</span><h4>Hiring a designer is a gamble</h4><blockquote>“Finding the right freelancer” was the hardest part, “because you never know if the freelancer will deliver what you want.”</blockquote></figure>
+        <figure class="find"><span class="k">Finding</span><h4>Good work costs a lot</h4><blockquote>“It went well, but good designers are expensive.”</blockquote></figure>
+        <figure class="find"><span class="k">Finding</span><h4>Easy to use, but the logo is the gap</h4><blockquote>“It was very easy to use, apart from the logo.” What would make it perfect? “A logo generation tool.”</blockquote></figure>
+      </div>
+    </div>
+    <div class="next-up"><span class="eyebrow">What I'm taking forward</span><p>The first interview backs up the data: owners want a brand without the cost and risk of hiring someone. It also shows where Brandate falls short. Today it suggests a simple mark and lets you upload your own logo, but this owner expected it to design the logo too. <b>Logo generation is the next feature I'm exploring.</b></p></div>
+    <div class="qg">
+      <h3 class="qg-title">Questions I asked</h3>
+      <ol class="qc-list">
+        <li class="qc qc1"><span class="qc-n">Q1</span><p>Tell me about the last time you needed a logo or a look for your business. What did you do?</p></li>
+        <li class="qc qc2"><span class="qc-n">Q2</span><p>What was the hardest part?</p></li>
+        <li class="qc qc3"><span class="qc-n">Q3</span><p>Did you pay anyone or use a tool? How did it go?</p></li>
+        <li class="qc qc4"><span class="qc-n">Q4</span><p>Describe your business in one sentence and try Brandate. What do you notice?</p></li>
+        <li class="qc qc5"><span class="qc-n">Q5</span><p>What would you do with this brand book next? What's missing?</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="identity">
+    <div class="sec-head"><span class="num">03</span><h2>Logo, colour &amp; <em class="gr">type</em></h2><p>A tool that makes brands needs a confident one of its own. Brandate's identity is built like a magazine: a cover story, an issue, bold type and four bright colours that show up across the whole product.</p></div>
+
+    <div class="logo-row">
+      <div class="logo-tile light"><img src="brandate/logo-teal.png" width="439" height="84" alt="Brandate wordmark in teal"></div>
+      <div class="logo-tile dark"><img src="brandate/logo-lime.png" width="439" height="84" alt="Brandate wordmark in lime on teal"></div>
+    </div>
+    <p class="note">A lowercase wordmark: teal on light pages, lime on dark ones, where teal is too dim. Under the app bar, a four-colour stripe carries the palette on every screen.</p>
+    <div class="stripe" aria-hidden="true"><i style="background:#034750"></i><i style="background:#D8FF29"></i><i style="background:#FFAEED"></i><i style="background:#FF8E3D"></i></div>
+
+    <h3 style="font-size:1.5rem;margin:48px 0 16px">Colour</h3>
+    <div class="pal">
+      <figure><i style="background:#034750"></i><figcaption>Teal<code>#034750</code></figcaption></figure>
+      <figure><i style="background:#D8FF29"></i><figcaption>Lime<code>#D8FF29</code></figcaption></figure>
+      <figure><i style="background:#FFAEED"></i><figcaption>Pink<code>#FFAEED</code></figcaption></figure>
+      <figure><i style="background:#FF8E3D"></i><figcaption>Orange<code>#FF8E3D</code></figcaption></figure>
+      <figure><i style="background:#1F1F1F"></i><figcaption>Ink<code>#1F1F1F</code></figcaption></figure>
+    </div>
+    <div class="grad">The AI gradient · used only on AI actions, like Generate</div>
+
+    <h3 style="font-size:1.5rem;margin:48px 0 16px">Type</h3>
+    <div class="type-spec">
+      <div class="aa" aria-hidden="true">Aa</div>
+      <div>
+        <div class="nm">Bricolage Grotesque</div>
+        <div class="al">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</div>
+        <div class="wt"><span style="font-weight:400">Regular</span><span style="font-weight:600">Semibold</span><span style="font-weight:800">Extra bold</span></div>
+      </div>
+    </div>
+
+    <h3 style="font-size:1.5rem;margin:48px 0 16px">Voice</h3>
+    <div class="mag">
+      <span class="k">Cover story</span>
+      <div class="t">Build a brand <em>people remember.</em></div>
+      <p style="margin:6px 0 0;font-size:1.1rem;max-width:46ch">One sentence in. A whole brand out. Three steps. No design degree.</p>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="sec-head"><span class="num">04</span><h2>The <em class="gr">flow</em></h2><p>One chat box, then four steps with a progress bar: Palette, Fonts, Visualization and Brand book. Every step can be edited, and AI actions always wear the gradient so it's clear what the AI does and what you do.</p></div>
+    <div class="demo">
+      <figure class="demo-phone"><video src="brandate/flow-4.mp4" poster="brandate/flow-poster-2.webp" width="600" height="1304" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording: typing a one-sentence brief, generating a brand, then stepping through palette, fonts, visualization and the brand book"></video>
+        <div class="vctrl">
+          <button type="button" id="vplay" aria-label="Pause video"><svg class="i-pause" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/></svg><svg class="i-play" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg></button>
+          <button type="button" id="vrestart" aria-label="Restart video"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg></button>
+          <div class="vbar" aria-hidden="true"><i id="vprog"></i></div>
+        </div>
+        <span class="vstep" id="vstep" aria-hidden="true">1 of 5 · Describe</span>
+      </figure>
+      <div class="demo-text">
+        <span class="eyebrow">Watch it work · 40 seconds</span>
+        <h3>From one sentence to a brand book</h3>
+        <ol class="demo-steps">
+          <li><b>Describe.</b> Type one sentence about the brand and press Generate.</li>
+          <li><b>Palette.</b> Five colours with roles: primary, secondary, accent, background and text.</li>
+          <li><b>Fonts.</b> A heading and body pair, shown as a real headline and paragraph.</li>
+          <li><b>Visualization.</b> The logo, product mockups, a website and an illustration in the new brand.</li>
+          <li><b>Brand book.</b> Brandate writes 13 pages you can flip through, edit and download.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="phones">
+      <figure class="phone"><img src="brandate/v-describe.webp" width="804" height="1748" alt="Describe screen: What are we building? with a one-sentence brief" loading="lazy" data-zoom><figcaption>Describe<span>One sentence, or start from an idea.</span></figcaption></figure>
+      <figure class="phone"><img src="brandate/v-palette.webp" width="804" height="1748" alt="Palette step with primary, secondary, accent, background and text colours" loading="lazy" data-zoom><figcaption>1 · Palette<span>Change, lock or remove any colour, and check contrast.</span></figcaption></figure>
+      <figure class="phone"><img src="brandate/v-fonts.webp" width="804" height="1748" alt="Fonts step with a heading and body font pair" loading="lazy" data-zoom><figcaption>2 · Fonts<span>A heading and body pair, with an AI font shuffle.</span></figcaption></figure>
+      <figure class="phone"><img src="brandate/v-board.webp" width="804" height="1748" alt="Visualization step: brand board with logo, monogram and reversed version" loading="lazy" data-zoom><figcaption>3 · Brand board<span>Logo, monogram and reversed version.</span></figcaption></figure>
+      <figure class="phone"><img src="brandate/v-products.webp" width="804" height="1748" alt="Product mockups: shop sign, shopping bag, packaging box and tote bag" loading="lazy" data-zoom><figcaption>3 · Products<span>A shop sign, a shopping bag, a box and a tote.</span></figcaption></figure>
+      <figure class="phone"><img src="brandate/v-website.webp" width="804" height="1748" alt="Website mockup in the brand colours and fonts" loading="lazy" data-zoom><figcaption>3 · Website<span>A landing page using the brand.</span></figcaption></figure>
+      <figure class="phone"><img src="brandate/v-illustration-2.webp" width="804" height="1748" alt="Brand illustration in the palette" loading="lazy" data-zoom><figcaption>3 · Illustration<span>A scene drawn in the palette.</span></figcaption></figure>
+      <figure class="phone"><img src="brandate/v-book.webp" width="804" height="1748" alt="Brand book step with the cover page preview" loading="lazy" data-zoom><figcaption>4 · Brand book<span>Flip through 13 pages, edit, download.</span></figcaption></figure>
+    </div>
+    <p class="note">The example brand, Saltbox, was generated from: “A small sushi shop with fresh fish every morning.”</p>
+  </section>
+
+  <section id="book">
+    <div class="sec-head"><span class="num">05</span><h2>The brand <em class="gr">book</em></h2><p>Thirteen pages, written and laid out by Brandate: story, logo rules, colour, contrast, type, voice, imagery and the brand in use. Tap any page to see it larger.</p></div>
+    <div class="book" id="book-grid">
+      <figure><img src="brandate/sushi-01.webp" width="900" height="1272" alt="Brand book cover" loading="lazy" data-zoom><figcaption>01 · Cover</figcaption></figure>
+      <figure><img src="brandate/sushi-03.webp" width="900" height="1462" alt="Brand story page" loading="lazy" data-zoom><figcaption>03 · Brand story</figcaption></figure>
+      <figure><img src="brandate/sushi-06.webp" width="900" height="1272" alt="Colour page" loading="lazy" data-zoom><figcaption>06 · Colour</figcaption></figure>
+      <figure><img src="brandate/sushi-08.webp" width="900" height="1455" alt="Typography page" loading="lazy" data-zoom><figcaption>08 · Typography</figcaption></figure>
+      <figure class="extra"><img src="brandate/sushi-02.webp" width="900" height="1272" alt="Contents page" loading="lazy" data-zoom><figcaption>02 · Contents</figcaption></figure>
+      <figure class="extra"><img src="brandate/sushi-04.webp" width="900" height="1272" alt="Logo page" loading="lazy" data-zoom><figcaption>04 · Logo</figcaption></figure>
+      <figure class="extra"><img src="brandate/sushi-05.webp" width="900" height="1272" alt="Using the logo page" loading="lazy" data-zoom><figcaption>05 · Using the logo</figcaption></figure>
+      <figure class="extra"><img src="brandate/sushi-07.webp" width="900" height="1282" alt="Colour in use and contrast page" loading="lazy" data-zoom><figcaption>07 · Colour in use</figcaption></figure>
+      <figure class="extra"><img src="brandate/sushi-09.webp" width="900" height="1587" alt="Voice and tone page" loading="lazy" data-zoom><figcaption>09 · Voice and tone</figcaption></figure>
+      <figure class="extra"><img src="brandate/sushi-10b.webp" width="900" height="1596" alt="Imagery and graphics page" loading="lazy" data-zoom><figcaption>10 · Imagery</figcaption></figure>
+      <figure class="extra"><img src="brandate/sushi-11.webp" width="900" height="1406" alt="In use page" loading="lazy" data-zoom><figcaption>11 · In use</figcaption></figure>
+      <figure class="extra"><img src="brandate/sushi-12.webp" width="900" height="1744" alt="Applications page" loading="lazy" data-zoom><figcaption>12 · Applications</figcaption></figure>
+      <figure class="extra"><img src="brandate/sushi-13.webp" width="900" height="1272" alt="Back cover" loading="lazy" data-zoom><figcaption>13 · Back cover</figcaption></figure>
+    </div>
+    <button class="more" id="more" type="button" aria-expanded="false" aria-controls="book-grid">Show all 13 pages</button>
+  </section>
+
+  <div class="links"><a class="btn" href="#work">← Back to all work</a></div>
+<a class="nxt" href="#boostscore"><small>Next project</small><b>BoostScore</b></a>

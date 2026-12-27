@@ -1,0 +1,47 @@
+<header class="hero" id="top">
+    <a class="back-link" href="#work">← All work</a>
+    <span class="eyebrow">Travel · Mobile app · Concept</span>
+    <h1><em class="gr">IRCTC</em> booking redesign</h1>
+    <div class="prose">
+      <p class="lead">I wanted to see if booking a train ticket on IRCTC could feel less stressful. I didn't try to redesign the whole app, just the part from searching for a train to having a ticket.</p>
+      <p class="disclaimer">This is a concept project. I'm not connected to IRCTC, and the trains, times and fares in the screens are made up.</p>
+    </div>
+  </header>
+
+  <section id="problem">
+    <div class="sec-head"><h2>The <em class="gr">problem</em></h2></div>
+    <div class="prose">
+      <p>Booking a ticket on the IRCTC app takes nine steps. When I went through it, three things slowed me down: I had to open each class separately to compare them, I typed every passenger's details again, and when a payment failed, nothing told me whether my money was gone.</p>
+      <p>I also checked the flow against Nielsen's 10 usability heuristics and made the same booking on ixigo and Paytm.</p>
+    </div>
+  </section>
+
+  <section id="wireframe">
+    <div class="sec-head"><h2><em class="gr">Wireframe</em></h2></div>
+    <figure class="wf"><img src="irctc/wireframe.webp" width="1560" height="1340" alt="Wireframe: today's booking takes 9 steps from search to ticket. The redesign takes 5: search, pick train and class, choose travellers, review and pay, then booked or payment failed. Pick a date branches off search and leads back into pick train and class." loading="lazy"></figure>
+    <div class="prose">
+      <p>Two changes made the biggest difference. Showing availability for every class right on the results list removed a whole step. Moving the captcha to login took it out of the booking path completely.</p>
+    </div>
+  </section>
+
+  <section id="design">
+    <div class="sec-head"><h2>The <em class="gr">screens</em></h2></div>
+    <div class="gallery">
+      <figure class="g-item"><div class="g-bg"><img src="irctc/01-search.webp" width="402" height="874" alt="Search screen" loading="lazy"></div><figcaption><b>Search</b><span>Dates and quota on one screen</span></figcaption></figure>
+      <figure class="g-item"><div class="g-bg"><img src="irctc/02-pick-a-date.webp" width="402" height="874" alt="Pick a date screen" loading="lazy"></div><figcaption><b>Pick a date</b><span>Dates not open yet are greyed out</span></figcaption></figure>
+      <figure class="g-item"><div class="g-bg"><img src="irctc/03-results.webp" width="402" height="874" alt="Results screen" loading="lazy"></div><figcaption><b>Results</b><span>Every class and fare on one card</span></figcaption></figure>
+      <figure class="g-item"><div class="g-bg"><img src="irctc/04-travellers.webp" width="402" height="874" alt="Travellers screen" loading="lazy"></div><figcaption><b>Travellers</b><span>Saved people, tick to add</span></figcaption></figure>
+      <figure class="g-item"><div class="g-bg"><img src="irctc/05-review-pay.webp" width="402" height="874" alt="Review and pay screen" loading="lazy"></div><figcaption><b>Review and pay</b><span>Every fee listed before you pay</span></figcaption></figure>
+      <figure class="g-item"><div class="g-bg"><img src="irctc/06-booked.webp" width="402" height="874" alt="Booking confirmed screen" loading="lazy"></div><figcaption><b>Booked</b><span>Big PNR, seats right below</span></figcaption></figure>
+      <figure class="g-item"><div class="g-bg"><img src="irctc/07-payment-failed.webp" width="402" height="874" alt="Payment failed screen" loading="lazy"></div><figcaption><b>Payment failed</b><span>Says where your money is</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="next">
+    <div class="sec-head"><h2>What's <em class="gr">next</em></h2></div>
+    <div class="prose">
+      <p>I haven't tested this with users yet. That's the next step: the same tasks on the current app and on my prototype, then comparing time and success.</p>
+      <p>After that, I'd like to look at Tatkal booking, where speed matters even more. I'd also add waitlist alerts, so people don't have to keep checking their PNR, and support for Hindi and other regional languages.</p>
+    </div>
+  </section>
+<a class="nxt" href="#ux-audit"><small>Next project</small><b>UX audit</b></a>

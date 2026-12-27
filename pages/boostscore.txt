@@ -1,0 +1,85 @@
+<header class="hero" id="top">
+    <a class="back-link" href="#work">← All work</a>
+    <img class="bs-logo" src="boostscore/logo-clean.png" width="688" height="540" alt="Boost Score logo">
+    <span class="eyebrow">Fintech · AI assistant · Mobile app</span>
+    <h1><em class="gr">BoostScore:</em> making ArjunaAI easier to discover</h1>
+    <p class="lead">BoostScore shows people their credit score and offers loans and cards. It also has an AI assistant, Arjuna, that most people would never find. I redesigned the Home screen and the Arjuna chat so the score explains itself, the next step is obvious, and help is one tap away.</p>
+    <dl class="facts"><div><dt>Role</dt><dd>Product designer</dd></div><div><dt>Type</dt><dd>Redesign</dd></div><div><dt>Scope</dt><dd>Home + ArjunaAI chat</dd></div><div><dt>Tools</dt><dd>Figma</dd></div></dl>
+  </header>
+
+  <section id="problem">
+    <div class="sec-head"><span class="eyebrow">01</span><h2>What wasn't <em class="gr">working</em></h2><p class="muted prose">I went through the live app screen by screen and noted where it got in the way. Six things stood out.</p></div>
+    <ol class="plist is-problem"><li><span class="pl-n">01</span><div><h3>The AI assistant was easy to miss</h3><p>Arjuna sat below the score as a strip of questions cut off at the screen edge. A second, locked “Credit Advisor Arjuna” card further down made it unclear which one to use.</p></div></li><li><span class="pl-n">02</span><div><h3>The score had no meaning attached</h3><p>A gauge showed 736, but nothing said whether that was good or what it meant for getting a loan.</p></div></li><li><span class="pl-n">03</span><div><h3>The main actions looked like links</h3><p>View Report and Instant Loan were small text links of equal weight, so nothing pointed to the next step.</p></div></li><li><span class="pl-n">04</span><div><h3>Unfinished features took prime space</h3><p>The “Popular” block showed House Rent, Tuition Fee and Mobile Prepaid, all marked “Soon”.</p></div></li><li><span class="pl-n">05</span><div><h3>The credit summary ran off the screen</h3><p>Payment history, credit mix and credit age sat in a row cut off at both edges.</p></div></li><li><span class="pl-n">06</span><div><h3>Arjuna only answered preset questions</h3><p>The chat asked people to pick from four questions. There was no way to type your own.</p></div></li></ol>
+  </section>
+
+  <section id="before">
+    <div class="sec-head"><span class="eyebrow">02</span><h2>Original <em class="gr">screens</em></h2></div>
+    <div class="gallery g3">
+      <figure class="g-item"><div class="g-bg"><img src="boostscore/before-home.webp" width="408" height="906" alt="Original BoostScore Home: score gauge, Arjuna suggestions cut off at the edge" loading="lazy"></div><figcaption><b>Home</b><br>Score first, Arjuna cut off below it.</figcaption></figure>
+      <figure class="g-item"><div class="g-bg"><img src="boostscore/before-home-scroll.webp" width="408" height="906" alt="Original Home scrolled: Soon features, locked Arjuna card and a sideways credit summary" loading="lazy"></div><figcaption><b>Home, scrolled</b><br>"Soon" features and a second, locked Arjuna card.</figcaption></figure>
+      <figure class="g-item"><div class="g-bg"><img src="boostscore/before-arjuna.webp" width="408" height="906" alt="Original Arjuna chat with four preset questions and no text box" loading="lazy"></div><figcaption><b>Arjuna chat</b><br>Four preset questions, no way to type.</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="changes">
+    <div class="sec-head"><span class="eyebrow">03</span><h2>What I <em class="gr">changed</em></h2><p class="muted prose">Each fix answers the problem with the same number. The product's structure stays the same, so it fits into the existing app.</p></div>
+    <ol class="plist is-fix"><li><span class="pl-n">01</span><div><h3>One clear way into AI</h3><p>“Ask ArjunaAI” is now the first card on Home and opens a full-screen chat. One entry point instead of two.</p></div></li><li><span class="pl-n">02</span><div><h3>A score that explains itself</h3><p>The score now has a label, a colour scale and one line of feedback, so people know where they stand.</p></div></li><li><span class="pl-n">03</span><div><h3>A clear next step</h3><p>Both actions became real buttons. Instant loan is the primary one, in the blue-purple gradient that now marks AI and key actions.</p></div></li><li><span class="pl-n">04</span><div><h3>Only what works today</h3><p>The “Soon” placeholders are gone, so the score, actions and summary fit on the first screen.</p></div></li><li><span class="pl-n">05</span><div><h3>The summary in full view</h3><p>Payment history, card usage and credit age sit side by side, each with a plain-language verdict.</p></div></li><li><span class="pl-n">06</span><div><h3>Ask anything</h3><p>A text box and voice input, with suggestions based on the person’s own score. Language moved to a simple picker.</p></div></li></ol>
+  </section>
+
+  <section id="after">
+    <div class="sec-head"><span class="eyebrow">04</span><h2>Redesigned <em class="gr">screens</em></h2></div>
+    <div class="gallery g2">
+      <figure class="g-item"><div class="g-bg"><img src="boostscore/after-home.webp" width="402" height="874" alt="Redesigned Home with Ask ArjunaAI on top, score with feedback, and clear actions" loading="lazy"></div><figcaption><b>Home</b></figcaption></figure>
+      <figure class="g-item"><div class="g-bg"><img src="boostscore/after-arjuna.webp" width="402" height="874" alt="Redesigned ArjunaAI chat with personal suggestions and a text box" loading="lazy"></div><figcaption><b>ArjunaAI</b></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="annotations">
+    <div class="sec-head"><span class="eyebrow">05</span><h2>Up <em class="gr">close</em></h2></div>
+    <p class="ann-hint"><span class="hint-dot" aria-hidden="true"></span>Tap a number on the screen to jump to its note. Change 5 is shown in the animation below.</p>
+    <div class="ann">
+      <div class="ann-shot">
+        <div class="ann-phone"><img src="boostscore/after-home.webp" width="402" height="874" alt="Redesigned homepage with numbered markers" loading="lazy"><a class="ann-dot" href="#note-1" style="left:-5%;top:18.7%" aria-label="Go to note 1">1</a><a class="ann-dot" href="#note-2" style="left:105%;top:26.7%" aria-label="Go to note 2">2</a><a class="ann-dot" href="#note-3" style="left:-5%;top:45%" aria-label="Go to note 3">3</a><a class="ann-dot" href="#note-4" style="left:105%;top:68.8%" aria-label="Go to note 4">4</a></div>
+      </div>
+      <ol class="ann-notes">
+        <li id="note-1"><span class="n">1</span><div><b>Making AI more discoverable</b><p>Moved the ArjunaAI entry point higher on the Home screen so users can access assistance without first scrolling through the financial content.</p></div></li>
+        <li id="note-2"><span class="n">2</span><div><b>Language preferences</b><p>Language is treated as a preference rather than navigation, keeping the navbar focused and uncluttered.</p></div></li>
+        <li id="note-3"><span class="n">3</span><div><b>Make the score actionable</b><p>The score is paired with contextual feedback and relevant actions, helping users understand their score and what they can do next.</p></div></li>
+        <li id="note-4"><span class="n">4</span><div><b>Brand-led CTAs</b><p>Used the purple-blue gradient for the primary action to reinforce the AI/brand language.</p></div></li>
+      </ol>
+    </div>
+
+    <div class="ann ann-flow">
+      <div class="flow-copy">
+        <div class="note-head"><span class="n">5</span><b>AI as an expandable layer</b></div>
+        <p>Moved ArjunaAI higher in the Home hierarchy and designed it to expand into a focused chat experience, making AI easier to discover while keeping the dashboard focused on financial information.</p>
+        <ol class="steps" aria-label="What happens">
+          <li class="st st-1">Home</li>
+          <li class="st st-2">Tap to open AI Experience</li>
+          <li class="st st-3">ArjunaAI</li>
+        </ol>
+      </div>
+      <div class="proto-wrap">
+        <div class="proto" id="note-5" role="img" aria-label="Animation: tapping Ask Arjuna AI on the homepage slides the ArjunaAI screen down from the top, then it slides back up.">
+          <img class="proto-home" src="boostscore/after-home.webp" width="402" height="874" alt="">
+          <span class="tap" style="left:50%;top:18.7%" aria-hidden="true"></span>
+          <div class="proto-clip" aria-hidden="true">
+            <div class="proto-sheet">
+              <img src="boostscore/arjuna-slide.webp" width="402" height="874" alt="">
+            </div>
+          </div>
+          <img class="proto-frame" src="boostscore/frame.png" width="402" height="874" alt="" aria-hidden="true">
+          <span class="tap tap-back" style="left:91.8%;top:10.5%" aria-hidden="true"></span>
+          <div class="proto-nav" aria-hidden="true"><img src="boostscore/arjuna-slide.webp" width="402" height="874" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="closing">
+    <div class="sec-head"><span class="eyebrow">06</span><h2>What I'd test <em class="gr">next</em></h2></div>
+    <div class="prose stack">
+      <p>My next step is a quick test: give five people the old and new Home and ask two things: where would you go to ask about your score, and what does your score mean for getting a loan? If people find ArjunaAI faster and can explain their score in their own words, the new hierarchy is working.</p>
+    </div>
+  </section>
+<a class="nxt" href="#irctc"><small>Next project</small><b>IRCTC</b></a>

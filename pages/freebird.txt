@@ -1,0 +1,33 @@
+<header>
+    <a class="back-link" href="#work">← All work</a>
+    <span class="eyebrow">Hospitality · Website · UI/UX</span>
+    <h1><em class="gr">Freebird Nest:</em> one website, two very different stays</h1>
+    <p class="lead">FreeBirdNest runs a lively backpacker hostel in Rishikesh and a quiet guesthouse in Jibhi. I designed a website that leads with the Rishikesh hostel culture while keeping Jibhi one tap away, with booking right on the first screen on both mobile and desktop.</p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Product designer</dd></div>
+      <div><dt>Type</dt><dd>Website</dd></div>
+      <div><dt>Platforms</dt><dd>Mobile &amp; desktop</dd></div>
+      <div><dt>Tools</dt><dd>Figma</dd></div>
+    </dl>
+  </header>
+
+  <div class="slides">
+    <img src="freebird/01.webp" width="1920" height="1023" alt="Freebird Hostel landing page shown on a laptop.">
+    <img src="freebird/02.webp" width="1920" height="545" alt="Overview: FreeBirdNest is a dual-location stay with a backpacker hostel in Rishikesh and a quiet guesthouse in Jibhi." loading="lazy">
+    <img src="freebird/03.webp" width="1920" height="1418" alt="The mobile site shown in a hand, with the booking form on the first screen." loading="lazy">
+    <img src="freebird/04.webp" width="1920" height="959" alt="Design goals: highlight Rishikesh as the main property, keep Jibhi easy to reach, and keep the journey consistent on mobile and desktop." loading="lazy">
+    <img src="freebird/05.webp" width="1920" height="948" alt="Typography in Poppins and the colour palette." loading="lazy">
+    <img src="freebird/06.webp" width="1920" height="1105" alt="Mobile screens: hero, booking and sticky navigation." loading="lazy">
+    <img src="freebird/07.webp" width="1920" height="1823" alt="Landing page design with room types and booking." loading="lazy">
+    <video poster="freebird/08-poster.jpg" width="1920" height="1080" autoplay muted loop playsinline preload="metadata" aria-label="Animated walkthrough of the Freebird Nest website."><source src="freebird/08.mp4" type="video/mp4"></video>
+    <img src="freebird/09.webp" width="1920" height="1417" alt="One-click switch to the second property, Jibhi." loading="lazy">
+    <img src="freebird/10.webp" width="1920" height="1822" alt="Jibhi property page with its own rooms and look." loading="lazy">
+    <img src="freebird/11.webp" width="1920" height="2432" alt="Reviews and location section, and challenges and solutions." loading="lazy">
+    <img src="freebird/12.webp" width="1920" height="377" alt="Thank you for watching." loading="lazy">
+  </div>
+
+  <div class="links">
+    <a class="btn primary" href="#work">← Back to all work</a>
+    <a class="btn" href="https://www.behance.net/gallery/226667447/Freebird-Nest-UI-UX-Website-Project" target="_blank" rel="noopener">View on Behance ↗</a>
+  </div>
+<a class="nxt" href="#talg"><small>Next project</small><b>Type-A Lazy Girl</b></a>

@@ -1,0 +1,31 @@
+<header>
+    <a class="back-link" href="#work">← All work</a>
+    <span class="eyebrow">AI hiring platform · UX audit &amp; testing</span>
+    <h1><em class="gr">UX audit</em> of an AI hiring platform</h1>
+    <p class="lead">A UX audit and testing assignment on RemoteRecruit, a platform for hiring global talent through video. I looked at how recruiters find candidates, found five usability issues, picked the most serious one and redesigned the candidate card and profile preview to fix it.</p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Product designer</dd></div>
+      <div><dt>Type</dt><dd>Audit &amp; redesign</dd></div>
+      <div><dt>Focus</dt><dd>Candidate search</dd></div>
+      <div><dt>Tools</dt><dd>Figma</dd></div>
+    </dl>
+  </header>
+
+  <div class="slides">
+    <img src="ux-audit/01.webp" width="1920" height="1080" alt="UX Audit and Testing Assignment cover: reviewing the product experience to find usability issues, friction points and improvement opportunities.">
+    <img src="ux-audit/02.webp" width="1920" height="1080" alt="Key UX pain point 1: unclear product positioning on the landing page." loading="lazy">
+    <img src="ux-audit/03.webp" width="1920" height="1080" alt="Pain point 2: weak search experience. Searching UX Designer returns nothing, while similar terms exist." loading="lazy">
+    <img src="ux-audit/04.webp" width="1920" height="1080" alt="Pain point 3: weak search context and result clarity on the results page." loading="lazy">
+    <img src="ux-audit/05.webp" width="1920" height="784" alt="Pain point 4: irrelevant search results. Top profiles under UX Design are not UX designers." loading="lazy">
+    <img src="ux-audit/06.webp" width="1920" height="1080" alt="Pain point 5: forced login too early. Users can view only one profile before signing in." loading="lazy">
+    <img src="ux-audit/07.webp" width="1920" height="1080" alt="High-priority UX issue: inaccurate search and candidate relevance, with examples of the top candidate profiles." loading="lazy">
+    <img src="ux-audit/08.webp" width="1920" height="2247" alt="Design assignment: new candidate card design and new profile preview modal." loading="lazy">
+    <img src="ux-audit/09.webp" width="1920" height="839" alt="Annotations for the new candidate card and the profile preview modal." loading="lazy">
+    <img src="ux-audit/10.webp" width="1920" height="400" alt="Closing slide: let's connect and discuss how I can bridge product, user and business needs." loading="lazy">
+  </div>
+
+  <div class="links">
+    <a class="btn primary" href="#work">← Back to all work</a>
+    <a class="btn" href="https://www.behance.net/gallery/253413043/UX-Audit-for-an-AI-Hiring-Platform" target="_blank" rel="noopener">View on Behance ↗</a>
+  </div>
+<a class="nxt" href="#mido"><small>Next project</small><b>Mido</b></a>
