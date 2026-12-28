@@ -373,7 +373,7 @@ body[data-v=about] .on-h,body:not([data-v=about]) .on-a{display:none!important}
 #pic{left:calc(50% - 140vh);width:280vh;height:140vh;top:-20vh;transform-origin:50% 62%}#co,#wk{left:0;top:0;opacity:0}#co{width:1900px;height:1180px}#wk{width:1440px;height:1700px}
 #sky{inset:0}#sky .hz{left:0;top:0;width:100%;height:100%;opacity:.18}#sky .st{left:calc(50% - max(50vw,89.95vh));top:calc(50% - max(27.8vw,50vh));width:max(100vw,179.9vh);height:max(55.6vw,100vh)}
 @media(min-aspect-ratio:28/10){#pic{left:0;width:100vw;object-fit:cover}}
-@media(max-aspect-ratio:1/1){#pic{left:calc(50% - 69.4vh);width:138.8vh}#co{width:600px;height:600px}#sky .hz{left:calc(50% - 90vh);width:180vh}}
+@media(max-aspect-ratio:1/1){#pic{left:calc(50% - 69.4*var(--vh,1vh));width:calc(138.8*var(--vh,1vh));height:calc(140*var(--vh,1vh));top:calc(-20*var(--vh,1vh))}#co{width:600px;height:600px}#sky .hz{left:calc(50% - 90vh);width:180vh}}
 body{overflow-x:clip}
 /* the first screen: the picture is there at once, and the words come up quickly, one after another */
 #hin h1 .wd>span{animation-duration:.55s!important}#hin h1 em .wd>span{animation-duration:.55s,9s!important}#hin h1 .wd>span{will-change:transform}#hin .who,#hin .in{animation:up .4s cubic-bezier(.2,.7,.2,1) both!important}#hin .who{animation-delay:0s!important}#hin .in{animation-delay:.22s!important}#hin .bt{animation:up .4s cubic-bezier(.2,.7,.2,1) .3s both}@keyframes up{from{opacity:0;transform:translateY(14px)}}#hin .pl.rv:not(.o){animation:drift 9s steps(72) infinite alternate!important}#hin .pl.o.rv{animation:none!important}
@@ -405,7 +405,7 @@ body{overflow-x:clip}
 @media(max-width:600px){body[data-v=about] #cin{padding-bottom:40px}}
 @media(max-width:350px){#pn{gap:10px}#pn .fl{width:88px}#pn .q{font-size:20px}}
 /* on a phone the projects stand on plain black, so the ring does not run behind the words */
-@media(max-width:600px){#work.w{position:relative;isolation:isolate}#work.w::before{content:"";position:absolute;inset:0;z-index:-1;background:#0C0C0C;transition:opacity .4s ease}.fly #work.w::before{opacity:0;transition-duration:.22s}.fly.fwd #work.w::before{opacity:1;transition:none;animation:blk var(--T,1236ms) linear both}}@keyframes blk{0%,30%{opacity:0}88%,to{opacity:1}}
+@media(max-width:600px){#work.w{position:relative;isolation:isolate}#work.w::before{content:"";position:absolute;inset:0;z-index:-1;background:#0C0C0C;transition:opacity .4s ease}.fly #work.w::before{opacity:0;transition-duration:.22s}.fly.fwd #work.w::before{opacity:1;transition:none;animation:blk var(--T,1236ms) linear both}}@media(max-width:600px){.fly.rev #work.w::before{opacity:0;transition:none;animation:blkr var(--T,1236ms) linear both}}@keyframes blkr{0%{opacity:1}26%,to{opacity:0}}@keyframes blk{0%,30%{opacity:0}88%,to{opacity:1}}
 /* while the page moves between two screens the bar stays solid, so no text runs across the menu */
 .fly #bar{background:#0C0C0C!important;border-bottom-color:var(--hl)!important}
 /* the greeting is plain words: no photo and no box, so nothing here looks like a button */
