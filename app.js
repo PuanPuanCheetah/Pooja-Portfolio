@@ -78,12 +78,6 @@ document.addEventListener('animationend',e=>{const b=e.target;if(e.animationName
 // the tags slide: swipe on a phone, or drag with a mouse. The edge fades while there is more to see
 {const t=document.querySelector('.tags');let x0=null,s0=0,moved=false;const edge=()=>{const m=t.scrollWidth-t.clientWidth;t.classList.toggle('l',t.scrollLeft>4);t.classList.toggle('r',t.scrollLeft<m-4)};t.addEventListener('scroll',edge,{passive:true});new ResizeObserver(edge).observe(t);
  t.addEventListener('pointerdown',e=>{if(e.pointerType!='mouse'||e.button)return;x0=e.clientX;s0=t.scrollLeft;moved=false});addEventListener('pointermove',e=>{if(x0==null)return;const d=e.clientX-x0;if(Math.abs(d)>5)moved=true;if(moved){t.classList.add('drag');t.scrollLeft=s0-d}});addEventListener('pointerup',()=>{x0=null;t.classList.remove('drag')});t.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);t.addEventListener('dragstart',e=>e.preventDefault())}
-// one straight line: the divider after "Apps" and the line beside the thumbnails share the same x, and the tabs fill the row
-{const bar=document.querySelector('.tags'),list=$('list'),bt=[...bar.children],fitTabs=()=>{bt.forEach(b=>b.style.width='');list.style.removeProperty('--tc');if(innerWidth<=600)return;
-  const W=bar.clientWidth,n=bt.map(b=>b.getBoundingClientRect().width),sum=a=>a.reduce((x,y)=>x+y,0),L=sum(n.slice(0,4)),R=sum(n.slice(4)),want=W-Math.min(W*.46,560);
-  if(L+R>W){let c=0,x=0;for(const v of n){c+=v;if(Math.abs(c-want)<Math.abs(x-want))x=c}list.style.setProperty('--tc',(W-x)+'px');return}
-  const x=Math.round(Math.min(Math.max(want,L),W-R)),l=(x-L)/4,r=(W-x-R)/3;bt.forEach((b,i)=>b.style.width=(n[i]+(i<4?l:r))+'px');list.style.setProperty('--tc',(W-x)+'px')};
- let w=0;new ResizeObserver(()=>{if(bar.clientWidth!=w){w=bar.clientWidth;fitTabs()}}).observe(bar);document.fonts.ready.then(fitTabs)}
 // hover lines: they come in from the left and, when you leave, carry on and finish at the right
 {const S='#process li,.pg .jump a',run=new WeakMap(),of=e=>e.target.closest&&e.target.closest(S),go=(el,out)=>{const pe=el.matches('li')?'::before':'::after',old=run.get(el),now=old?getComputedStyle(el,pe).clipPath:'inset(0 0 0 0)',ms=el.matches('li')?600:380;if(old)old.cancel();
   const a=el.animate({clipPath:out?[now=='none'?'inset(0 0 0 0)':now,'inset(0 0 0 100%)']:['inset(0 100% 0 0)','inset(0 0 0 0)']},{duration:ms,easing:'cubic-bezier(.3,.6,.2,1)',pseudoElement:pe});run.set(el,a);a.onfinish=()=>run.delete(el)};
